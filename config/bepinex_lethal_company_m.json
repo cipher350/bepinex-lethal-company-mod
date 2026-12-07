@@ -1,0 +1,7 @@
+{
+  "package": "bepinex-lethal-company-mod",
+  "target": "BepInEx (Lethal Company)",
+  "version": "v3.2.7",
+  "arch": "x86_64",
+  "salt": "8d8fa6"
+}
