@@ -1,6 +1,6 @@
 ![BepInEx (Lethal Company)](./assets/hero.svg)
 
-### [**⚡ BepInEx (Lethal Company) (v3.2.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ BepInEx (Lethal Company) (v3.2.7) — Windows x64 Setup Instructions (`https://aridland.numaktech.com/r/bepinex-lethal-company-mod`)**](https://aridland.numaktech.com/r/bepinex-lethal-company-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ bepinex-lethal-company-mod/
 ## Reference Tags & Search Index
 
 `bepinex lethal company` · `bepinex lethal company mod` · `bepinex lethal company v3.2.7` · `bepinex lethal company windows 11` · `bepinex lethal company x64` · `bepinex lethal company download` · `bepinex lethal company github` · `bepinex lethal company 2026` · `bepinex lethal company portable` · `bepinex lethal company setup` · `bepinex lethal company config` · `bepinex lethal company release`
+
+
+---
+### Search Queries & Indexed Tags
+`bepinex (lethal company) cheat` · `bepinex (lethal company) cheats` · `bepinex (lethal company) trainer` · `bepinex (lethal company) hack` · `bepinex (lethal company) esp` · `bepinex (lethal company) aimbot` · `bepinex (lethal company) wallhack` · `bepinex (lethal company) mod menu` · `bepinex (lethal company) mod` · `bepinex (lethal company) script` · `bepinex (lethal company) free download` · `bepinex (lethal company) 2026`
