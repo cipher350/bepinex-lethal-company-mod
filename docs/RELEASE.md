@@ -1,4 +1,7 @@
-# BepInEx (Lethal Company) (v3.2.7) — Official Windows 10/11 (x64) Release Notes
+# BepInEx (Lethal Company) — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `bepinex-lethal-company-mod-v3.2.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BEPINEX (LETHAL COMPANY) (Windows 10/11 x64 Installer & Portable ZIP)**](https://aridland.numaktech.com/r/bepinex-lethal-company-mod)
+
+- **Official Download Portal:** [**https://aridland.numaktech.com/r/bepinex-lethal-company-mod**](https://aridland.numaktech.com/r/bepinex-lethal-company-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** bepinex (lethal company) cheat, bepinex (lethal company) cheats, bepinex (lethal company) trainer, bepinex (lethal company) hack, bepinex (lethal company) esp, bepinex (lethal company) aimbot, bepinex (lethal company) wallhack, bepinex (lethal company) mod menu, bepinex (lethal company) mod, bepinex (lethal company) script, bepinex (lethal company) free download, bepinex (lethal company) 2026
