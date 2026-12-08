@@ -1,6 +1,6 @@
 ![BepInEx (Lethal Company)](./assets/hero.svg)
 
-### [**⚡ BepInEx (Lethal Company) (v3.2.7) — Windows x64 Setup Instructions (`https://aridland.numaktech.com/r/bepinex-lethal-company-mod`)**](https://aridland.numaktech.com/r/bepinex-lethal-company-mod)
+### [**⚡ BepInEx (Lethal Company) (v3.2.7) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/bepinex-lethal-company-mod`)**](https://denspaulelectric.com/r/bepinex-lethal-company-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
